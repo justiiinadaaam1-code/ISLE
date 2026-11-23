@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		490748CD30B1D33B0039F885 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 490748CC30B1D33A0039F885 /* WidgetKit.framework */; };
+		490748CF30B1D33B0039F885 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 490748CE30B1D33B0039F885 /* SwiftUI.framework */; };
+		490748E030B1D33C0039F885 /* ISLEWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 490748CA30B1D33A0039F885 /* ISLEWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		490748AA30B1D0F30039F885 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,17 +27,64 @@
 			remoteGlobalIDString = 4907489B30B1D0F10039F885;
 			remoteInfo = ISLE;
 		};
+		490748DE30B1D33C0039F885 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4907489430B1D0F10039F885 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 490748C930B1D33A0039F885;
+			remoteInfo = ISLEWidgetExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		490748E530B1D33C0039F885 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				490748E030B1D33C0039F885 /* ISLEWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		4907489C30B1D0F10039F885 /* ISLE.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ISLE.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		490748A930B1D0F30039F885 /* ISLETests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ISLETests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		490748B330B1D0F30039F885 /* ISLEUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ISLEUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		490748CA30B1D33A0039F885 /* ISLEWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ISLEWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		490748CC30B1D33A0039F885 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		490748CE30B1D33B0039F885 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		490748EF30B41E9E0039F885 /* ISLEWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ISLEWidgetExtension.entitlements; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		490748E130B1D33C0039F885 /* Exceptions for "ISLEWidget" folder in "ISLEWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 490748C930B1D33A0039F885 /* ISLEWidgetExtension */;
+		};
+		490748EA30B1D6610039F885 /* Exceptions for "ISLE" folder in "ISLEWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				ISLEActivityAttributes.swift,
+				PetIntents.swift,
+				PetStore.swift,
+			);
+			target = 490748C930B1D33A0039F885 /* ISLEWidgetExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		4907489E30B1D0F10039F885 /* ISLE */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				490748EA30B1D6610039F885 /* Exceptions for "ISLE" folder in "ISLEWidgetExtension" target */,
+			);
 			path = ISLE;
 			sourceTree = "<group>";
 		};
@@ -43,6 +96,14 @@
 		490748B630B1D0F30039F885 /* ISLEUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = ISLEUITests;
+			sourceTree = "<group>";
+		};
+		490748D030B1D33B0039F885 /* ISLEWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				490748E130B1D33C0039F885 /* Exceptions for "ISLEWidget" folder in "ISLEWidgetExtension" target */,
+			);
+			path = ISLEWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -69,15 +130,27 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		490748C730B1D33A0039F885 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				490748CF30B1D33B0039F885 /* SwiftUI.framework in Frameworks */,
+				490748CD30B1D33B0039F885 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		4907489330B1D0F10039F885 = {
 			isa = PBXGroup;
 			children = (
+				490748EF30B41E9E0039F885 /* ISLEWidgetExtension.entitlements */,
 				4907489E30B1D0F10039F885 /* ISLE */,
 				490748AC30B1D0F30039F885 /* ISLETests */,
 				490748B630B1D0F30039F885 /* ISLEUITests */,
+				490748D030B1D33B0039F885 /* ISLEWidget */,
+				490748CB30B1D33A0039F885 /* Frameworks */,
 				4907489D30B1D0F10039F885 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -88,8 +161,18 @@
 				4907489C30B1D0F10039F885 /* ISLE.app */,
 				490748A930B1D0F30039F885 /* ISLETests.xctest */,
 				490748B330B1D0F30039F885 /* ISLEUITests.xctest */,
+				490748CA30B1D33A0039F885 /* ISLEWidgetExtension.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		490748CB30B1D33A0039F885 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				490748CC30B1D33A0039F885 /* WidgetKit.framework */,
+				490748CE30B1D33B0039F885 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -102,10 +185,12 @@
 				4907489830B1D0F10039F885 /* Sources */,
 				4907489930B1D0F10039F885 /* Frameworks */,
 				4907489A30B1D0F10039F885 /* Resources */,
+				490748E530B1D33C0039F885 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				490748DF30B1D33C0039F885 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				4907489E30B1D0F10039F885 /* ISLE */,
@@ -163,6 +248,28 @@
 			productReference = 490748B330B1D0F30039F885 /* ISLEUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		490748C930B1D33A0039F885 /* ISLEWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 490748E230B1D33C0039F885 /* Build configuration list for PBXNativeTarget "ISLEWidgetExtension" */;
+			buildPhases = (
+				490748C630B1D33A0039F885 /* Sources */,
+				490748C730B1D33A0039F885 /* Frameworks */,
+				490748C830B1D33A0039F885 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				490748D030B1D33B0039F885 /* ISLEWidget */,
+			);
+			name = ISLEWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = ISLEWidgetExtension;
+			productReference = 490748CA30B1D33A0039F885 /* ISLEWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -184,6 +291,9 @@
 						CreatedOnToolsVersion = 26.6;
 						TestTargetID = 4907489B30B1D0F10039F885;
 					};
+					490748C930B1D33A0039F885 = {
+						CreatedOnToolsVersion = 26.6;
+					};
 				};
 			};
 			buildConfigurationList = 4907489730B1D0F10039F885 /* Build configuration list for PBXProject "ISLE" */;
@@ -203,6 +313,7 @@
 				4907489B30B1D0F10039F885 /* ISLE */,
 				490748A830B1D0F30039F885 /* ISLETests */,
 				490748B230B1D0F30039F885 /* ISLEUITests */,
+				490748C930B1D33A0039F885 /* ISLEWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
@@ -223,6 +334,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		490748B130B1D0F30039F885 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		490748C830B1D33A0039F885 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -253,6 +371,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		490748C630B1D33A0039F885 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -265,6 +390,11 @@
 			isa = PBXTargetDependency;
 			target = 4907489B30B1D0F10039F885 /* ISLE */;
 			targetProxy = 490748B430B1D0F30039F885 /* PBXContainerItemProxy */;
+		};
+		490748DF30B1D33C0039F885 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 490748C930B1D33A0039F885 /* ISLEWidgetExtension */;
+			targetProxy = 490748DE30B1D33C0039F885 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -393,10 +523,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ISLE/ISLE.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WUST35AZDA;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -424,10 +558,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = ISLE/ISLE.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WUST35AZDA;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -530,6 +668,68 @@
 			};
 			name = Release;
 		};
+		490748E330B1D33C0039F885 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ISLEWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WUST35AZDA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ISLEWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ISLEWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.justinadam.ISLE.ISLEWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		490748E430B1D33C0039F885 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_ENTITLEMENTS = ISLEWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = WUST35AZDA;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ISLEWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = ISLEWidget;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.justinadam.ISLE.ISLEWidget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -565,6 +765,15 @@
 			buildConfigurations = (
 				490748C430B1D0F30039F885 /* Debug */,
 				490748C530B1D0F30039F885 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		490748E230B1D33C0039F885 /* Build configuration list for PBXNativeTarget "ISLEWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				490748E330B1D33C0039F885 /* Debug */,
+				490748E430B1D33C0039F885 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
