@@ -33,6 +33,8 @@ The Dynamic Island **Feed** action adds 10 percentage points of Fullness, up to 
 
 A screenshot of the expanded Dynamic Island will be added here in a future update.
 
+> **Icon confession:** The current app icon is just a joke and a placeholder 😅 — it should be replaced with a proper, original icon in a future update.
+
 ## 🛠 Built with
 
 - **Swift & SwiftUI** for the iOS app
