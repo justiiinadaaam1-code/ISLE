@@ -1,6 +1,24 @@
+# macOS
 .DS_Store
+
+# Xcode-generated files
 DerivedData/
 build/
 xcuserdata/
 *.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# Swift Package Manager local state
 .swiftpm/
+.build/
+
+# Local signing and secrets (never commit real credentials)
+*.p12
+*.mobileprovision
+*.cer
+*.key
+.env
+.env.*
+
+# Leave project.pbxproj, source files and asset catalogs tracked
